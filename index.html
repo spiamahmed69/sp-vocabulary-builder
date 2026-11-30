@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Your English Vocabulary | SP Vocabulary Builder — SP Siam Ahmed Project</title>
+<meta name="description" content="Build English vocabulary with word collections, flashcards, quizzes and spelling practice. Add your own words, revise the difficult ones first and track progress — free in the browser. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-vocabulary-builder/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Build Your English Vocabulary | SP Vocabulary Builder — SP Siam Ahmed Project">
+<meta property="og:description" content="Word collections, flashcards, multiple-choice quizzes and spelling practice. Your words stay on your device — free, no sign-up. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-vocabulary-builder/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-vocabulary-builder/favicon.svg">
+<meta property="og:site_name" content="SP Vocabulary Builder">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Build Your English Vocabulary | SP Vocabulary Builder — SP Siam Ahmed Project">
+<meta name="twitter:description" content="Word collections, flashcards, quizzes and spelling practice — free in the browser.">
+<meta name="theme-color" content="#2E1A47">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP Vocabulary Builder","url":"https://spiamahmed69.github.io/sp-vocabulary-builder/","description":"Build English vocabulary with word collections, flashcards, multiple-choice quizzes and spelling practice. Words and progress are saved only in the browser.","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-vocabulary-builder/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the vocabulary app</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M8 8h8M8 12h5"/></svg></span><span><b>SP Vocabulary Builder</b><span>Learn · Practise · Remember</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Learn</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">Education · English · A Nlith Agency project</p>
+<h1>Grow a vocabulary that stays with you</h1>
+<p class="lead">Collect the words you meet, learn them with flashcards, test yourself with quizzes and spelling practice — and SP Vocabulary Builder brings the difficult words back first. Everything is saved in your own browser. No account, no upload, no cost.</p>
+<div class="stat-row" id="dashStats" aria-label="Your overall progress"></div>
+</div>
+<div class="hero-card" aria-label="Example word">
+<p class="word">resilient</p>
+<p class="pos">adjective</p>
+<p class="def">Able to recover quickly from difficult conditions.</p>
+<p class="ex">“Resilient learners keep trying after a poor result.”</p>
+<p class="small" style="color:#CFC3E6;margin-top:12px">One of 36 example words included to try — every one can be edited or deleted.</p>
+</div></div></div></section>
+
+<div class="wrap">
+<div class="notice" id="notice" role="status" hidden></div>
+<div class="app-grid">
+<aside aria-label="Collections and data">
+<div class="panel">
+<h2>Your collections</h2>
+<ul class="col-list" id="colList"></ul>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+<button type="button" class="btn btn-ghost btn-sm" id="renameColBtn">Rename</button>
+<button type="button" class="btn btn-ghost btn-sm" id="exportColBtn">Export</button>
+<button type="button" class="btn btn-danger btn-sm" id="deleteColBtn">Delete</button>
+</div>
+<div id="colFormWrap" style="margin-top:16px"></div>
+</div>
+<div class="panel" style="margin-top:16px">
+<h2>Back up your words</h2>
+<p class="muted small">Your words live only in this browser. Export a copy before clearing browser data.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button type="button" class="btn btn-ghost btn-sm" id="exportAllBtn">Export all</button>
+<label class="btn btn-ghost btn-sm" for="importInput" style="cursor:pointer">Import JSON</label>
+<input type="file" id="importInput" accept="application/json,.json" hidden>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+<button type="button" class="btn btn-ghost btn-sm" id="resetBtn">Restore examples</button>
+<button type="button" class="btn btn-danger btn-sm" id="clearAllBtn">Clear everything</button>
+</div>
+<p class="muted small" style="margin-top:10px">Import accepts a JSON file exported from SP Vocabulary Builder. Restoring the examples replaces your current words.</p>
+</div>
+</aside>
+
+<section aria-label="Vocabulary study area">
+<div class="panel" style="margin-bottom:16px">
+<div class="tabs" role="tablist" aria-label="Study modes">
+<button type="button" class="tab" role="tab" data-mode="learn" aria-selected="true">Learn — flashcards</button>
+<button type="button" class="tab" role="tab" data-mode="quiz" aria-selected="false">Quiz — multiple choice</button>
+<button type="button" class="tab" role="tab" data-mode="spell" aria-selected="false">Spelling practice</button>
+</div>
+<div id="studyPanel"></div>
+</div>
+
+<div class="panel">
+<h2>Words in <span id="selectedColName">—</span> <span class="muted small" id="wordCount"></span></h2>
+<div class="toolbar">
+<input type="search" id="searchInput" placeholder="Search a word, meaning or synonym…" aria-label="Search words">
+<select id="posFilter" aria-label="Filter by part of speech">
+<option value="">All parts of speech</option>
+<option value="noun">Noun</option>
+<option value="verb">Verb</option>
+<option value="adjective">Adjective</option>
+<option value="adverb">Adverb</option>
+</select>
+<select id="sortSelect" aria-label="Sort words">
+<option value="az">Sort: A–Z</option>
+<option value="accuracy">Sort: lowest accuracy first</option>
+<option value="newest">Sort: newest first</option>
+</select>
+</div>
+<div class="toolbar">
+<label style="display:flex;gap:8px;align-items:center;margin:0;font-weight:600"><input type="checkbox" id="difficultFirst" checked style="width:auto"> Difficult words first</label>
+<button type="button" class="btn btn-ghost btn-sm" id="clearFilters">Clear filters</button>
+<button type="button" class="btn btn-gold btn-sm" id="addWordBtn" style="margin-left:auto">Add a word</button>
+</div>
+<ul class="word-list" id="wordList" style="margin-top:14px"></ul>
+
+<div id="wordFormWrap" hidden style="margin-top:18px;border-top:1.5px solid var(--line);padding-top:8px">
+<h3 id="formTitle">Add a new word</h3>
+<form id="wordForm" novalidate>
+<label for="wordInput">Word <span class="req">*</span></label>
+<input id="wordInput" type="text" maxlength="40" placeholder="e.g. diligent" required>
+<label for="posInput">Part of speech</label>
+<select id="posInput">
+<option value="noun">Noun</option>
+<option value="verb">Verb</option>
+<option value="adjective">Adjective</option>
+<option value="adverb">Adverb</option>
+</select>
+<label for="defInput">Definition <span class="req">*</span></label>
+<textarea id="defInput" rows="2" maxlength="300" placeholder="What does the word mean, in your own words?" required></textarea>
+<label for="exInput">Example sentence</label>
+<textarea id="exInput" rows="2" maxlength="300" placeholder="Use the word in a sentence of your own."></textarea>
+<label for="synInput">Synonyms (comma separated)</label>
+<input id="synInput" type="text" maxlength="120" placeholder="e.g. hardworking, studious">
+<div class="toolbar">
+<button type="submit" class="btn">Save word</button>
+<button type="button" class="btn btn-ghost" id="cancelEdit" hidden>Cancel</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP Vocabulary Builder</h3><p>Build English vocabulary with collections, flashcards, quizzes and spelling practice. Words and progress are saved only on your own device — nothing is uploaded.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Learn vocabulary</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-vocabulary-builder">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-vocabulary-builder/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-vocabulary-builder">github.com/spiamahmed69/sp-vocabulary-builder</a>.</p>
+</div></footer>
+<script src="js/modules/seed.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
